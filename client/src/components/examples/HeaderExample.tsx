@@ -1,4 +1,4 @@
-import { AppProvider } from '../AppContext';
+import { AppProvider } from '../../contexts/AppContext';
 import Header from '../layout/Header';
 
 export default function HeaderExample() {

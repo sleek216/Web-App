@@ -1,4 +1,4 @@
-import { AppProvider } from '../AppContext';
+import { AppProvider } from '../../contexts/AppContext';
 import AdminPanel from '../AdminPanel';
 
 export default function AdminPanelExample() {
