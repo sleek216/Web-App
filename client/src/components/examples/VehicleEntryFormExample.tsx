@@ -1,4 +1,4 @@
-import { AppProvider } from '../AppContext';
+import { AppProvider } from '../../contexts/AppContext';
 import VehicleEntryForm from '../VehicleEntryForm';
 
 export default function VehicleEntryFormExample() {

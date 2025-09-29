@@ -1,4 +1,4 @@
-import { AppProvider } from '../AppContext';
+import { AppProvider } from '../../contexts/AppContext';
 import ShopOwnerDashboard from '../ShopOwnerDashboard';
 
 export default function ShopOwnerDashboardExample() {

@@ -1,4 +1,4 @@
-import { AppProvider } from '../AppContext';
+import { AppProvider } from '../../contexts/AppContext';
 import Navigation from '../layout/Navigation';
 import { useState } from 'react';
 

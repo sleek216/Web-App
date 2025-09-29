@@ -1,4 +1,4 @@
-import { AppProvider } from '../AppContext';
+import { AppProvider } from '../../contexts/AppContext';
 import DistanceCalculator from '../DistanceCalculator';
 
 export default function DistanceCalculatorExample() {

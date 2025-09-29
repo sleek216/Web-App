@@ -1,4 +1,4 @@
-import { AppProvider } from '../AppContext';
+import { AppProvider } from '../../contexts/AppContext';
 import VehicleExitSystem from '../VehicleExitSystem';
 
 export default function VehicleExitSystemExample() {
